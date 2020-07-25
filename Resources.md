@@ -1,5 +1,6 @@
 ## Python
 * [Properties vs Getters & Setters](https://www.python-course.eu/python3_properties.php)
+* [Autocomplete for CLI](https://docs.python.org/3/library/readline.html)
 
 ## Climbing
 * [Guide to Climbing and Disciplines](https://www.outsideonline.com/2062326/beginners-guide-rock-climbing)

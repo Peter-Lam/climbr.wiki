@@ -13,4 +13,5 @@
 * [Elasticsearch API](https://elasticsearch-py.readthedocs.io/en/master/api.html)
 * [Glossary of Terms](https://www.elastic.co/guide/en/elasticsearch/reference/current/glossary.html)
 * [Indexes and Other Terms](https://www.elastic.co/blog/what-is-an-elasticsearch-index)
-* [Uploading JSON files with Python](https://www.elastic.co/guide/en/elasticsearch/reference/current/docs-bulk.html)
+* [Uploading JSON files with Python](http://carrefax.com/new-blog/2018/3/12/load-json-files-into-elasticsearch)
+* [Bulk API Docs](https://www.elastic.co/guide/en/elasticsearch/reference/current/docs-bulk.html)

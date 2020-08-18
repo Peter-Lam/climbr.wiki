@@ -8,8 +8,9 @@
 ## Python
 * [Properties vs Getters & Setters](https://www.python-course.eu/python3_properties.php)
 * [Autocomplete for CLI](https://docs.python.org/3/library/readline.html)
+* [cURL to Python](https://curl.trillworks.com/#python)
 
-# Elasticsearch
+## Elasticsearch
 * [Elasticsearch API](https://elasticsearch-py.readthedocs.io/en/master/api.html)
 * [Glossary of Terms](https://www.elastic.co/guide/en/elasticsearch/reference/current/glossary.html)
 * [Indexes and Other Terms](https://www.elastic.co/blog/what-is-an-elasticsearch-index)

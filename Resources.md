@@ -21,6 +21,7 @@
 * [cURL to Python](https://curl.trillworks.com/#python)
 * [Sphinx Docstrings](https://sphinx-rtd-tutorial.readthedocs.io/en/latest/docstrings.html)
 * [Requests Library](https://requests.readthedocs.io/en/master/)
+* [Sending Emails](https://blog.mailtrap.io/sending-emails-in-python-tutorial-with-code-examples/)
 
 ## Elasticsearch
 * [Elasticsearch API](https://elasticsearch-py.readthedocs.io/en/master/api.html)
@@ -32,3 +33,6 @@
 ## Kibana
 * [REST API](https://www.elastic.co/guide/en/kibana/master/using-api.html)
 * [TSVB Visualization Guide](https://www.elastic.co/guide/en/kibana/current/TSVB.html)
+
+## Misc
+* [VSCode Log Highlighter](https://github.com/emilast/vscode-logfile-highlighter)

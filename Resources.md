@@ -16,6 +16,7 @@
 ***
 
 ## Python
+* [Locating Elements with Selenium](https://selenium-python.readthedocs.io/locating-elements.html)
 * [Properties vs Getters & Setters](https://www.python-course.eu/python3_properties.php)
 * [Autocomplete for CLI](https://docs.python.org/3/library/readline.html)
 * [cURL to Python](https://curl.trillworks.com/#python)
